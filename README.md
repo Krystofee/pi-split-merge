@@ -21,11 +21,27 @@ If the parent pi isn't running, the summary waits in the inbox and is delivered 
 
 ## Install
 
+Install globally (all projects):
+
 ```bash
 pi install git:github.com/Krystofee/pi-split-merge
 ```
 
-Or copy `extensions/split-merge.ts` into `~/.pi/agent/extensions/`.
+Install for the current project only (writes to `.pi/settings.json`, shareable with your team):
+
+```bash
+pi install -l git:github.com/Krystofee/pi-split-merge
+```
+
+Try it without installing:
+
+```bash
+pi -e git:github.com/Krystofee/pi-split-merge
+```
+
+Or just copy `extensions/split-merge.ts` into `~/.pi/agent/extensions/` (global) or `.pi/extensions/` (project).
+
+After installing into a running pi, run `/reload`. Both panes need the extension loaded — the parent instance runs the inbox watcher that receives `/merge` summaries.
 
 ## Notes
 

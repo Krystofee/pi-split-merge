@@ -164,7 +164,8 @@ export default function (pi: ExtensionAPI) {
           {
             apiKey: auth.apiKey,
             headers: auth.headers,
-            maxTokens: Math.min(ctx.model.maxTokens ?? 16000, 16000),
+            // dost prostoru i pro thinking tokeny, ať summary nevyjde prázdné
+          maxTokens: Math.min(ctx.model.maxTokens ?? 32000, 32000),
             // custom provider (claude-code) jede přes streamSimple a thinking řídí
             // přes `reasoning`; plain anthropic přes `thinkingEnabled`/`effort`.
             // Bez toho se pošle thinking.type=disabled, což fable-5 odmítá (400).
