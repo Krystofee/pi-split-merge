@@ -1,0 +1,15 @@
+{
+  "name": "pi-split-merge",
+  "version": "0.1.0",
+  "description": "Pi extension: /split clones the current session into a new terminal pane (iTerm2/tmux), /merge sends a summary back to the parent session",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "repository": "github:Krystofee/pi-split-merge",
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
